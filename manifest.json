@@ -7,7 +7,22 @@
   "theme_color": "#120a07",
   "icons": [
     { "src": "./assets/icon-whiteBackground-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "./assets/icon-whiteBackground-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "./assets/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+    { "src": "./assets/icon-whiteBackground-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "screenshots": [
+    {
+      "src": "./assets/screenshot-desktop.png",
+      "sizes": "2560x1440",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Fluxum on desktop"
+    },
+    {
+      "src": "./assets/screenshot-mobile.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Fluxum on mobile"
+    }
   ]
 }

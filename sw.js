@@ -1,4 +1,4 @@
-const CACHE_NAME = "fluxum-v1";
+const CACHE_NAME = "fluxum-v2";
 const ASSETS = [
   "./",
   "./index.html",
@@ -10,7 +10,7 @@ const ASSETS = [
   "./assets/icon.svg",
   "./assets/name.svg",
   "./assets/icon-whiteBackground-192.png",
-  "./assets/icon-whiteBackground-512.png"
+  "./assets/icon-whiteBackground-512.png",
 ];
 
 self.addEventListener("install", (e) => {
@@ -19,15 +19,9 @@ self.addEventListener("install", (e) => {
 });
 
 self.addEventListener("fetch", (e) => {
-  e.respondWith(
-    caches.match(e.request).then((res) => res || fetch(e.request))
-  );
+  e.respondWith(caches.match(e.request).then((res) => res || fetch(e.request)));
 });
 
 self.addEventListener("activate", (e) => {
-  e.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
-    )
-  );
+  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))));
 });
