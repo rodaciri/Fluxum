@@ -1,0 +1,13 @@
+{
+  "name": "Alloy Calculator",
+  "short_name": "AlloyCalc",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#120a07",
+  "theme_color": "#120a07",
+  "icons": [
+    { "src": "./assets/icon-whiteBackground-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./assets/icon-whiteBackground-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./assets/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

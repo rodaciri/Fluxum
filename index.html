@@ -1,0 +1,160 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script defer src="./translations.js"></script>
+        <script defer src="./app.js"></script>
+        <script defer src="./alpine.min.js"></script>
+        <link rel="stylesheet" href="./styles.css" />
+        <link rel="manifest" href="./manifest.json" />
+        <link rel="icon" type="image/png" href="./assets/icon-whiteBackground-192.png" />
+        <link rel="apple-touch-icon" href="./assets/icon-whiteBackground-192.png" />
+        <meta name="theme-color" content="#120a07" />
+        <title>Fluxum</title>
+    </head>
+    <body>
+        <div class="container" x-data="calculator()">
+            <div class="topBar">
+                <div class="brand">
+                    <img src="./assets/icon.svg" alt="Fundi" class="brand-icon" />
+                    <img src="./assets/name.svg" alt="Fundi" class="brand-name" />
+                </div>
+
+                <select x-model="lang" aria-label="Language" name="lang-select" class="select-lang input" @change="localStorage.setItem('lang', lang)">
+                    <option value="en">🇬🇧</option>
+                    <option value="es">🇪🇸</option>
+                    <option value="pt">🇵🇹</option>
+                    <option value="fr">🇫🇷</option>
+                    <option value="zh">🇨🇳</option>
+                </select>
+
+                <input type="checkbox" id="dark-mode" class="theme-switch" aria-label="Cambiar tema" />
+            </div>
+            <div class="inputs">
+                <div class="radios-metal">
+                    <input type="radio" name="metal" id="silver-radio" value="silver" x-model="metal" />
+                    <label for="silver-radio" x-text="t.silver"></label>
+                    <input type="radio" name="metal" id="gold-radio" value="gold" x-model="metal" />
+                    <label for="gold-radio" x-text="t.gold"></label>
+                    <input type="radio" name="metal" id="platinum-radio" value="platinum" x-model="metal" />
+                    <label for="platinum-radio" x-text="t.platinum"></label>
+                </div>
+
+                <div>
+                    <label x-text="t.fineness"></label>
+
+                    <div class="radios-units">
+                        <template x-for="item in listFinenesses[metal]" :key="item.value">
+                            <div style="display: contents">
+                                <input type="radio" name="fineness" :id="'fineness-' + item.value" :value="String(item.value)" x-model="selectedFineness" />
+                                <label :for="'fineness-' + item.value" x-text="item.label"></label>
+                            </div>
+                        </template>
+
+                        <input type="radio" name="fineness" id="fineness-custom" value="custom" x-model="selectedFineness" />
+                        <label for="fineness-custom" x-text="t.custom"></label>
+                    </div>
+
+                    <input
+                        x-show="selectedFineness === 'custom'"
+                        type="text"
+                        class="input-number"
+                        inputmode="numeric"
+                        x-model="customFineness"
+                        @input="customFineness = $el.value.replace(/\D/g, '')"
+                        placeholder="e.g. 750"
+                    />
+                </div>
+            </div>
+
+            <div class="outputs">
+                <div class="cards" id="cards-container">
+                    <div class="card" data-role="base">
+                        <h3 x-text="t.base_metal"></h3>
+                        <div class="card-field">
+                            <input type="number" class="input-number" :value="base.pct" readonly />
+                            <span>‰</span>
+                        </div>
+                        <div class="card-field">
+                            <input type="number" class="input-number" placeholder="0.00" step="any" x-model="base.weight" @input="onBaseWeight()" />
+                            <span x-text="units"></span>
+                        </div>
+                    </div>
+
+                    <template x-for="(item, index) in alloys" :key="index">
+                        <div class="card" data-role="alloy">
+                            <h3 x-text="t.alloying_element"></h3>
+                            <div class="card-field">
+                                <input
+                                    type="number"
+                                    class="input-number"
+                                    :class="{ error: alloyError }"
+                                    placeholder="0"
+                                    step="any"
+                                    x-model="item.pct"
+                                    :disabled="item.locked"
+                                    @input="onAlloyPct(index)"
+                                />
+                                <span>‰</span>
+                            </div>
+                            <div class="card-field">
+                                <input
+                                    type="number"
+                                    class="input-number"
+                                    :class="{ error: alloyError }"
+                                    placeholder="0.00"
+                                    step="any"
+                                    x-model="item.weight"
+                                    :disabled="item.locked"
+                                    @input="onAlloyWeight(index)"
+                                />
+                                <span x-text="units"></span>
+                            </div>
+                            <label class="card-lock">
+                                <input type="checkbox" x-model="item.locked" />
+                                <span x-text="t.block"></span>
+                            </label>
+                        </div>
+                    </template>
+
+                    <div class="card card-actions">
+                        <button type="button" class="btn-card-action btn-add" id="btn-add-alloy" aria-label="Add alloying element" @click="addAlloying()">+</button>
+                        <button
+                            type="button"
+                            class="btn-card-action btn-remove"
+                            id="btn-remove-alloy"
+                            aria-label="Remove alloying element"
+                            @click="removeAlloying()"
+                            :disabled="alloys.length <= 1 || alloys.every((a) => a.locked)"
+                        >
+                            −
+                        </button>
+                    </div>
+                </div>
+
+                <div class="weight">
+                    <label for="weight-input" x-text="t.weight"></label>
+                    <div class="weight-wrapper">
+                        <input type="number" class="input-number" id="weight-input" name="weight-input" placeholder="0.00" step="any" x-model="totalWeight" @input="onTotalWeight()" />
+                        <div class="radios-units">
+                            <input type="radio" name="unit" id="unit-g" value="g" x-model="units" />
+                            <label for="unit-g">g</label>
+                            <input type="radio" name="unit" id="unit-kg" value="kg" x-model="units" />
+                            <label for="unit-kg">Kg</label>
+                            <input type="radio" name="unit" id="unit-ozt" value="ozt" x-model="units" />
+                            <label for="unit-ozt">ozt</label>
+                            <input type="radio" name="unit" id="unit-dwt" value="dwt" x-model="units" />
+                            <label for="unit-dwt">dwt</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+            if ("serviceWorker" in navigator) {
+                navigator.serviceWorker.register("./sw.js");
+            }
+        </script>
+    </body>
+</html>

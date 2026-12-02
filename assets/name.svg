@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="102.06233mm"
+   height="22.274328mm"
+   viewBox="0 0 102.06233 22.274328"
+   version="1.1"
+   id="svg3758"
+   inkscape:version="1.2.2 (b0a8486, 2022-12-01)"
+   sodipodi:docname="name.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview3760"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.47215208"
+     inkscape:cx="280.62992"
+     inkscape:cy="87.895409"
+     inkscape:window-width="1318"
+     inkscape:window-height="699"
+     inkscape:window-x="48"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs3755" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-30.223551,-125.5949)">
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:28.9277px;font-family:aakar;-inkscape-font-specification:'aakar Bold';text-align:center;text-anchor:middle;fill:#ffd900;fill-opacity:1;stroke-width:0.449792;stroke-dasharray:none"
+       x="57.834995"
+       y="147.57996"
+       id="text15047"><tspan
+         sodipodi:role="line"
+         id="tspan15045"
+         x="57.834995"
+         y="147.57996"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:28.9277px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#ffd900;fill-opacity:1;stroke-width:0.449792">Flux</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:28.9277px;font-family:aakar;-inkscape-font-specification:'aakar Bold';text-align:center;text-anchor:middle;fill:#d6d6d7;fill-opacity:1;stroke-width:0.449792;stroke-dasharray:none"
+       x="110.74919"
+       y="147.57996"
+       id="text15785"><tspan
+         sodipodi:role="line"
+         id="tspan15783"
+         x="110.74919"
+         y="147.57996"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:28.9277px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#d6d6d7;fill-opacity:1;stroke-width:0.449792">um</tspan></text>
+  </g>
+</svg>
