@@ -70,7 +70,7 @@ input.error:focus {
     flex-direction: column;
     justify-content: space-between;
     min-height: 100dvh;
-    padding: 1rem 1.5rem 2.5rem;
+    padding: 1rem 1.5rem 1rem;
     background: linear-gradient(180deg, var(--background), color-mix(in srgb, var(--primary) 50%, transparent));
 }
 
@@ -348,4 +348,22 @@ input.error:focus {
 
 .btn-card-action.btn-add {
     border-bottom: 2px dashed color-mix(in srgb, var(--text) 30%, transparent);
+}
+
+.footer {
+    text-align: center;
+    padding-top: 1.5rem;
+    font-size: 0.8rem;
+}
+
+.footer a {
+    color: var(--text);
+    opacity: 0.55;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+.footer a:hover {
+    opacity: 1;
+    text-decoration: underline;
 }
