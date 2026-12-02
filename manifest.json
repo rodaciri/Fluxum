@@ -1,6 +1,6 @@
 {
-  "name": "Alloy Calculator",
-  "short_name": "AlloyCalc",
+  "name": "Fluxum",
+  "short_name": "Fluxum",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#120a07",

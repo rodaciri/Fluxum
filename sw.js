@@ -1,4 +1,4 @@
-const CACHE_NAME = "alloy-calc-v2";
+const CACHE_NAME = "fluxum-v1";
 const ASSETS = [
   "./",
   "./index.html",
