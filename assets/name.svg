@@ -24,15 +24,15 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="false"
-     inkscape:zoom="0.47215208"
-     inkscape:cx="280.62992"
-     inkscape:cy="87.895409"
+     inkscape:zoom="1.8886083"
+     inkscape:cx="192.46977"
+     inkscape:cy="70.15748"
      inkscape:window-width="1318"
      inkscape:window-height="699"
      inkscape:window-x="48"
      inkscape:window-y="32"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer1" />
+     inkscape:current-layer="text15047" />
   <defs
      id="defs3755" />
   <g
@@ -40,27 +40,39 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-30.223551,-125.5949)">
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:28.9277px;font-family:aakar;-inkscape-font-specification:'aakar Bold';text-align:center;text-anchor:middle;fill:#ffd900;fill-opacity:1;stroke-width:0.449792;stroke-dasharray:none"
-       x="57.834995"
-       y="147.57996"
-       id="text15047"><tspan
-         sodipodi:role="line"
-         id="tspan15045"
-         x="57.834995"
-         y="147.57996"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:28.9277px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#ffd900;fill-opacity:1;stroke-width:0.449792">Flux</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:28.9277px;font-family:aakar;-inkscape-font-specification:'aakar Bold';text-align:center;text-anchor:middle;fill:#d6d6d7;fill-opacity:1;stroke-width:0.449792;stroke-dasharray:none"
-       x="110.74919"
-       y="147.57996"
-       id="text15785"><tspan
-         sodipodi:role="line"
-         id="tspan15783"
-         x="110.74919"
-         y="147.57996"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:28.9277px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#d6d6d7;fill-opacity:1;stroke-width:0.449792">um</tspan></text>
+    <g
+       aria-label="Flux"
+       id="text15047"
+       style="font-weight:bold;font-size:28.9277px;font-family:aakar;-inkscape-font-specification:'aakar Bold';text-align:center;text-anchor:middle;fill:#ffd900;stroke-width:0.449792">
+      <path
+         d="M 34.533778,147.57996 H 30.223551 V 126.92558 H 42.05498 v 3.58703 h -7.521202 v 5.3227 h 7.000503 v 3.58703 h -7.000503 z"
+         style="font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'"
+         id="path291" />
+      <path
+         d="M 50.067946,147.57996 H 45.757719 V 125.5949 h 4.310227 z"
+         style="font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'"
+         id="path293" />
+      <path
+         d="m 69.073399,131.78543 v 15.79453 h -3.297758 l -0.578554,-2.02494 h -0.231422 q -0.75212,1.21496 -2.082794,1.76459 -1.301747,0.54962 -2.777059,0.54962 -2.545638,0 -4.078806,-1.3596 -1.533168,-1.38853 -1.533168,-4.42594 v -10.29826 h 4.310227 v 9.22794 q 0,1.6778 0.607482,2.54564 0.607481,0.86783 1.938156,0.86783 1.967083,0 2.690276,-1.33068 0.723192,-1.3596 0.723192,-3.87631 v -7.43442 z"
+         style="font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'"
+         id="path295" />
+      <path
+         d="m 76.826011,139.50913 -5.091276,-7.7237 h 4.888782 l 3.066336,5.03342 3.095264,-5.03342 h 4.888781 l -5.14913,7.7237 5.380552,8.07083 h -4.888781 l -3.326686,-5.40948 -3.326686,5.40948 h -4.888781 z"
+         style="font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'"
+         id="path297" />
+    </g>
+    <g
+       aria-label="um"
+       id="text15785"
+       style="font-weight:bold;font-size:28.9277px;font-family:aakar;-inkscape-font-specification:'aakar Bold';text-align:center;text-anchor:middle;fill:#d6d6d7;stroke-width:0.449792">
+      <path
+         d="m 103.79211,131.78543 v 15.79453 h -3.29776 l -0.578554,-2.02494 h -0.231422 q -0.75212,1.21496 -2.082794,1.76459 -1.301746,0.54962 -2.777059,0.54962 -2.545638,0 -4.078806,-1.3596 -1.533168,-1.38853 -1.533168,-4.42594 v -10.29826 h 4.310227 v 9.22794 q 0,1.6778 0.607482,2.54564 0.607482,0.86783 1.938156,0.86783 1.967084,0 2.690276,-1.33068 0.723193,-1.3596 0.723193,-3.87631 v -7.43442 z"
+         style="font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'"
+         id="path300" />
+      <path
+         d="m 126.84747,131.49615 q 2.69028,0 4.04988,1.38853 1.38853,1.35961 1.38853,4.39701 v 10.29827 h -4.31023 v -9.22794 q 0,-3.41347 -2.37207,-3.41347 -1.70673,0 -2.42992,1.21496 -0.7232,1.21497 -0.7232,3.50026 v 7.92619 h -4.31022 v -9.22794 q 0,-3.41347 -2.37208,-3.41347 -1.79351,0 -2.48778,1.3596 -0.66534,1.33068 -0.66534,3.84739 v 7.43442 h -4.31022 v -15.79453 h 3.29776 l 0.57855,2.02494 h 0.23142 q 0.72319,-1.21496 1.96708,-1.76459 1.27282,-0.54963 2.63243,-0.54963 1.73566,0 2.95062,0.57856 1.21496,0.54963 1.85137,1.73566 h 0.37606 q 0.7232,-1.21496 1.99601,-1.76459 1.30175,-0.54963 2.66135,-0.54963 z"
+         style="font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'"
+         id="path302" />
+    </g>
   </g>
 </svg>

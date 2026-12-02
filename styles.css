@@ -78,6 +78,7 @@ input.error:focus {
     display: flex;
     padding: 1rem;
     align-items: center;
+    gap: 0.5rem;
 }
 
 .brand {
@@ -97,12 +98,15 @@ input.error:focus {
     width: auto;
 }
 
-.select-lang{
+.select-lang {
     border: 1px solid color-mix(in srgb, var(--text) 15%, transparent);
     border-radius: 999px;
-    font-size: 1.5rem;
+    font-size: 1rem;
+    line-height: 1;
+    padding: 0 0.4rem;
     margin-left: auto;
     height: 26px;
+    cursor: pointer;
 }
 
 .theme-switch {
@@ -189,7 +193,9 @@ input.error:focus {
     font-weight: 600;
     cursor: pointer;
     border-radius: calc(var(--radius) - 4px);
-    transition: background 0.2s ease, box-shadow 0.2s ease;
+    transition:
+        background 0.2s ease,
+        box-shadow 0.2s ease;
 }
 
 .radios-metal label {
@@ -326,7 +332,9 @@ input.error:focus {
     font-weight: 300;
     color: var(--text);
     cursor: pointer;
-    transition: background-color 0.2s ease, opacity 0.2s ease;
+    transition:
+        background-color 0.2s ease,
+        opacity 0.2s ease;
 }
 
 .btn-card-action:hover:not(:disabled) {
